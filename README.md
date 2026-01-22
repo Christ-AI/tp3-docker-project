@@ -11,26 +11,46 @@ Chaque étape illustre la montée en complexité : conteneurs isolés, communica
 
 ## Structure du projet
 tp3-docker-project/
+
 ├─ step0/  → Initialisation et nettoyage
+
 │  └─ launch.ps1
 ├─ step1/  → HTTP + PHP-FPM (phpinfo)
+
 │  ├─ config/default.conf
+
 │  ├─ src/index.php
+
 │  └─ launch.ps1
+
 ├─ step2/  → Ajout de MariaDB + test CRUD
+
 │  ├─ config/default.conf
+
 │  ├─ src/index.php
+
 │  ├─ src/test.php
+
 │  ├─ db/create.sql
+
 │  ├─ Dockerfile
+
 │  └─ launch.ps1
+
 └─ step3/  → Version finale avec Docker Compose
+
    ├─ config/default.conf
+   
    ├─ src/index.php
+   
    ├─ src/test.php
+   
    ├─ db/create.sql
+   
    ├─ Dockerfile
+   
    ├─ docker-compose.yml
+   
    └─ launch.ps1
 
 ## Étape 0 — Initialisation
